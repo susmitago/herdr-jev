@@ -217,6 +217,8 @@ Then pick something small:
 
 ### How to contribute
 
+For a walkthrough of what you are changing, start with the [daily workflow](docs/daily.md), [execution history](docs/execution-history.md), or [FrameJam review](docs/framejam-review.md).
+
 1. Find an [open issue](https://github.com/flaviomartil/herdr-jev/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee), comment `/assign` and a bot assigns you if it's free.
 2. Branch from `main` in your fork and make your change.
 3. Run `bun run typecheck && bun run test` and open a PR that says `Closes #<issue>`.
